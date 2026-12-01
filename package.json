@@ -1,0 +1,21 @@
+{
+  "name": "saucedemo-lenguaje-natural",
+  "version": "1.0.0",
+  "description": "Tests E2E de saucedemo con Page Object Model y lenguaje natural, sin selectores",
+  "type": "module",
+  "scripts": {
+    "test": "node --import tsx --test --test-concurrency=1 tests/*.test.ts",
+    "test:login": "node --import tsx --test tests/login.test.ts",
+    "test:productos": "node --import tsx --test tests/productos.test.ts",
+    "test:compra": "node --import tsx --test tests/compra.test.ts"
+  },
+  "dependencies": {
+    "@browserbasehq/stagehand": "^3.7.4",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
